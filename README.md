@@ -2,7 +2,9 @@
 
 ### 🧬 Biomedical Engineering Student | Future Biomedical Innovator | Technology Enthusiast
 
-Welcome to my GitHub profile! I'm **Wamala Barnabas**, a second-year Biomedical Engineering student at **Sciences and Technology University of Oran – Mohamed Boudiaf (USTO-MB)**.
+Welcome to my GitHub profile! 
+
+I'm **Wamala Barnabas**, a Biomedical Engineering student at **Sciences and Technology University of Oran – Mohamed Boudiaf (USTO-MB)**.
 
 I'm passionate about the intersection of **engineering, medicine, and technology**, and how innovative engineering solutions can transform healthcare and improve people's lives.
 
@@ -12,7 +14,7 @@ I'm currently building my academic foundation, exploring the fascinating world o
 
 ## 🎓 About Me
 
-- 🎓 **Education:** Second-Year Biomedical Engineering Student
+- 🎓 **Education:** Currently a Second-Year Biomedical Engineering Student
 - 🏛️ **University:** Sciences and Technology University of Oran – Mohamed Boudiaf (USTO-MB)
 - 🧬 **Field:** Biomedical Engineering
 - 🔬 **Interests:** Medical Technology, Healthcare Innovation, Medical Devices & Biomedical Research
@@ -60,16 +62,7 @@ I'm always open to connecting with fellow students, engineers, researchers, tech
 ---
 
 
-
----
-
-### 💭 A Thought I Live By
-
-*"The future of healthcare lies in the hands of those who dare to bring engineering and medicine together."*
-
----
-
 <p align="center">
 &#x20; <b>Thanks for visiting my profile! 🚀</b><br/>
-&#x20; Let's learn, innovate, and make a difference together.
+&#x20; Let's connect, learn, innovate, and make a difference together.
 </p>
