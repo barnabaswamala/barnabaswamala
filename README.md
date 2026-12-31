@@ -43,15 +43,16 @@ As I progress through my Biomedical Engineering studies, I'm looking forward to 
 I'm always open to connecting with fellow students, engineers, researchers, technology enthusiasts, and anyone passionate about innovation and healthcare.
 
 <p align="center">   
-  <a href="https://www.linkedin.com/in/wamala-barnabas">     
+  <a href="https://www.linkedin.com/in/wamala-barnabas" target="_blank">     
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   
   </a>   
-  <a href="https://web.facebook.com/wamala.barnabas.2025">     
+  <a href="https://web.facebook.com/wamala.barnabas.2025" target="_blank">     
     <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>   
-  </a>   <a href="https://www.instagram.com/barnabaswamala">     
+  </a>   
+  <a href="https://www.instagram.com/barnabaswamala" target="_blank">     
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>   
   </a>   
-  <a href="mailto\:wamalabarnabas2002\@gmail.com">     
+  <a href="https://mailto:wamalabarnabas2002@gmail.com" target="_blank">     
     <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   
   </a> 
 </p>
