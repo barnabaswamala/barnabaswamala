@@ -43,8 +43,8 @@ As I progress through my Biomedical Engineering studies, I'm looking forward to 
 I'm always open to connecting with fellow students, engineers, researchers, technology enthusiasts, and anyone passionate about innovation and healthcare.
 
 <p align="center">   
-  <a href="[https://www.linkedin.com/in/wamala-barnabas](https://www.linkedin.com/in/wamala-barnabas)">     
-    <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   
+  <a href="https://www.linkedin.com/in/wamala-barnabas">     
+    <img src="[ttps://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   
   </a>   
   <a href="[https://web.facebook.com/wamala.barnabas.2025](https://web.facebook.com/wamala.barnabas.2025)">     
     <img src="[https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook"/>   
@@ -68,7 +68,7 @@ I'm always open to connecting with fellow students, engineers, researchers, tech
 
 ---
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile! 🚀\</b>\<br/>
+<p align="center">
+&#x20; <b>Thanks for visiting my profile! 🚀</b><br/>
 &#x20; Let's learn, innovate, and make a difference together.
-\</p>
+</p>
