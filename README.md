@@ -44,7 +44,7 @@ I'm always open to connecting with fellow students, engineers, researchers, tech
 
 <p align="center">   
   <a href="https://www.linkedin.com/in/wamala-barnabas">     
-    <img src="[ttps://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   
   </a>   
   <a href="[https://web.facebook.com/wamala.barnabas.2025](https://web.facebook.com/wamala.barnabas.2025)">     
     <img src="[https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook"/>   
